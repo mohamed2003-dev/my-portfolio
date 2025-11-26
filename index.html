@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MyPortfolio</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <!-- ----------Home--------- -->
+        <div id="header">
+            <div class="container">
+                <nav>
+                    <h1>Portfolio</h1>
+                    <ul id="sidemenu">
+
+                        <li><a href="#header">Home</a></li>
+                        <li><a href="#About">About</a></li>
+                        <li><a href="#Services">Services</a></li>
+                        <li><a href="#Portfolio">Portfolio</a></li>
+                        <li><a href="#Contact">Contact</a></li>
+                        <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+                    </ul>
+                    <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+
+                </nav>
+                <div class="header_text">
+                    <p>Hi,I'M <span>Mohamed Abd<br> Elazem</span></p>
+                    <p>Web Developer</p>
+                    <h2></h2>
+                </div>
+            </div>
+
+        </div>
+        <!-- ----------About--------- -->
+        <div id="About">
+            <div class="container">
+                <div class="addd">
+                    <div class="About-col-1">
+                        <img
+                            src="img/WhatsApp Image 2025-06-24 at 2.15.29 AM (1).jpeg"
+                            alt>
+                    </div>
+                    <div class="About-col-2">
+                        <h1 class="sub-title">About Me</h1>
+                        <p>Hi, I'M Mohamed Abd Elazem, A Front-End Developer
+                            specializing
+                            in Angular<br> . I Love Creating Modern,
+                            resposive,And User-Friendly Web
+                            applications that<br> bring ideas to life. with a
+                            strong focus on clean design
+                            and efficient code, <br>Iaim to deliver smooth user
+                            experienecs, I'm always learing new
+                            technologies<br> to improve my skills and stay
+                            updated with the latest trends in web development
+
+                        </p>
+                        <div class="tab-titles">
+                            <p class="tab-links active-link"
+                                onclick="opentab('skills',event)">skills</p>
+                            <p class="tab-links"
+                                onclick="opentab('Experience',event)">Experience</p>
+                            <p class="tab-links"
+                                onclick="opentab('Education',event)">Education</p>
+                        </div>
+                        <div class="tab-contents active-tab" id="skills">
+                            <ul>
+                                <li>HTML , CSS <br><br> JavaScript , TypeScript
+                                    <br><br> Bootstrap , Responsive Desing
+                                    <br><br> Git&GitHub , Angular</li>
+
+                            </ul>
+                        </div>
+                        <div class="tab-contents" id="Experience">
+                            <ul>
+                                <li>We Development<br><br>Front-End
+                                    Developer<br><br>Angular</li>
+
+                            </ul>
+                        </div>
+                        <div class="tab-contents" id="Education">
+                            <ul>
+                                <li><span>Bachelo of InFormation
+                                        Systems</span><br><br>Higher institute
+                                    for Computers and<br>Information
+                                    System-Tanta</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- -------------------Services------------------ -->
+        <div id="Services">
+            <div class="container">
+                <h1 class="sub-title">My Services</h1>
+                <div class="Services-list">
+                    <div class="list">
+                        <i class="fa-solid fa-code"></i>
+                        <h2>Web Development</h2>
+                        <p>I create responsive and modern Websites<br>using HTML
+                            , CSS , JavaScript and Angular.</p>
+                        <a href="#">Learn more</a>
+                    </div>
+                    <div class="list">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <h2>Single Page Application</h2>
+                        <p>I build fast and interactive
+                            Single-Page<br>Application Using Angular.</p>
+                        <a href="#">Learn more</a>
+                    </div>
+                    <div class="list">
+                        <i class="fa-solid fa-crop-simple"></i>
+                        <h2>UI/UX Design</h2>
+                        <p>I improve the design and user experience
+                            for<br>better performance and usability.</p>
+                        <a href="#">Learn more</a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <!-- --------------------Portfolio----------------- -->
+        <div id="Portfolio">
+            <div class="container">
+                <h1 class="sub-title">My Work</h1>
+                <div class="work-list">
+                    <div class="work">
+                        <img
+                            src="img/photo-1575388902449-6bca946ad549.avif"
+                            alt>
+                            <div class="layer">
+                                <h3>Dashboard Desing</h3>
+                                <p>A modern and responsive admin dashboard built with Angular. It includes interactive charts user management, and real-time data updates.</p>
+                                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                    </div>
+                    <div class="work">
+                        <img
+                            src="img/premium_photo-1684785618727-378a3a5e91c5.avif"
+                            alt>
+                            <div class="layer">
+                            <h3>E-Commerec Website</h3>
+                            <p>An Angular-based e-commerce platform with product filtering, a shopping cart, and an easy checkout process for a smooth user experience.</p>
+                              <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                              </div>
+                    </div>
+                    <div class="work">
+                        <img src="img/photo-1467232004584-a241de8bcf5d.avif" alt>
+                         <div class="layer">
+                        <h3>Portfolio Website</h3>
+                        <p>A clean personal portfolio website that showcases my web development project and technical skills using Angular components and routing</p>
+                          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+                    </div>
+                     </div>
+                 
+                                
+                </div>
+                <a href="#" class="btn">See more</a>
+                 
+            </div>
+
+        </div>
+
+        <!-- -----------------------Contact-------------------- -->
+        <div id="Contact">
+            <div class="container">
+                <div class="addd">
+
+                    <div class="contact-left">
+
+                        <h1 class="sub-title">Contact Me</h1>
+                        <p> <i class="fa-solid fa-paper-plane"></i>Contact@example.com</p>
+                        <p> <i class="fa-solid fa-phone"></i>01151473180</p>
+                        <div class="social-icons">
+                            <a href="htpps://facebook.com"><i class="fa-brands fa-facebook"></i></a>
+                            <a href=""><i class="fa-brands fa-twitter"></i></a>
+                            <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                            <a href=""><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                                    <a href="img/Mohamed-AbdElazeem-Gad-FlowCV-Resume-20250728.pdf" download class="btn btn2">Download CV</a>
+                    </div>
+
+                    <div class="contact-right">
+
+                    <form>
+                        <input type="text" name="Name" placeholder="your name" required>
+                        <input type="email" name="Email" placeholder="your email" required>
+                        <textarea name="message" rows="6" placeholder="your message"></textarea>
+                        <button type="submit" class="btn2">submit</button>
+                    </form>
+
+                    </div>
+                </div>
+                
+            </div>
+            <div class="copyright">
+                <p>Designed & Developed <i class="fa-solid fa-heart"></i> by Mohamed ABD Elazem</p>
+            </div>
+        </div>
+
+
+
+        <script src="js/script.js"></script>
+    </body>
+</html>
